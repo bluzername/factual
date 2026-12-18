@@ -6,4 +6,4 @@ openai>=3.68.0
 requests>=2.34.2
 pillow>=9.0.0
 numpy>=1.21.0
-yt-dlp>=2026.12.6
+yt-dlp>=2026.12.12
